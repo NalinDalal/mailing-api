@@ -1,0 +1,49 @@
+{
+  "name": "mailing-api",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "version": "1.0.0",
+  "description": "High-performance SMTP mailing API built with Bun",
+  "scripts": {
+    "start": "bun run index.ts",
+    "dev": "bun --watch index.ts",
+    "client": "bun run client-example.ts",
+    "build": "bun build index.ts --outdir ./dist",
+    "type-check": "tsc --noEmit",
+    "lint": "eslint . --ext .ts,.tsx",
+    "format": "prettier --write .",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "@hono/node-server": "^1.5.0",
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "hono": "^4.9.6",
+    "nodemailer": "^7.0.6"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/nodemailer": "^6.4.14",
+    "eslint": "^8.56.0",
+    "@typescript-eslint/eslint-plugin": "^6.19.0",
+    "@typescript-eslint/parser": "^6.19.0",
+    "prettier": "^3.2.4"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "keywords": [
+    "bun",
+    "smtp",
+    "email",
+    "mailing",
+    "api",
+    "bulk-email",
+    "hono",
+    "typescript"
+  ],
+  "engines": {
+    "bun": ">=1.0.0"
+  }
+}
